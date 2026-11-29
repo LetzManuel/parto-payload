@@ -1,10 +1,12 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "notes": [
-    "Licence model for partner workspaces: a licence now has partner users (people of your own company, by e-mail domain) and customer seats (people of a customer or of a provider such as middleware or SAP). The workspace card and the members list show how many of each are used.",
-    "Customer seats have an end date per person (“Customer seat until” when you invite, “Date…” in the members list). On that day the access ends: the owner's or an admin's app removes it, and everything stays with the partner.",
-    "An ended or invalid licence never locks anyone out of their data: members can still look, check and export, but cannot change anything or invite people. The app warns 7 days before a licence ends.",
-    "Licences are not required yet. They are switched on once Parto publishes its licence key."
+    "Partner rules: every workspace has its own rules on top of the Parto standard (accepted values and findings, value synonyms, error lessons). Every member uses them for the workspace's customers; only the owner and admins change them. Open them with “Partner rules” on the workspace card under Cloud sync.",
+    "Learning in a workspace: admins can choose “All customers of the workspace” in Approve and learn and when marking an error solved. Other members learn for the customer or the environment only, and their own “all my customers” rules do not count for workspace customers, so everyone checks them the same way.",
+    "“Copy from my own rules…” hands chosen entries of your own standard to the workspace, one by one. A rules file changed by anyone other than the owner or an admin is ignored.",
+    "Customer access: on an interface's Versions & sign-off tab, “Share interfaces…” gives named people of the customer, its middleware provider or its SAP team access to chosen interfaces only, with an end date. Each person uses a customer seat of the licence; on the end date the access is removed.",
+    "Sides: Coupa columns, transformation and target columns each belong to the partner, the customer, the middleware provider or the SAP / ERP team, and single rows can belong to one side. People change only their side and comment on the rest.",
+    "The people open “Shared interfaces” in their own Parto Payload: mapping with their side editable, comments, status and approval, payloads to copy, and a payload test on their device. Their changes come back under “Review changes” one by one, and you choose what to take over. Changes outside their side, or to values you changed in the meantime, are not ticked. What you take over is logged with their name and recorded as a revision."
   ],
-  "builtAt": "2026-11-29T06:12:30.248Z"
+  "builtAt": "2026-11-29T07:47:23.593Z"
 }
