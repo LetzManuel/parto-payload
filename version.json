@@ -1,12 +1,10 @@
 {
-  "version": "0.25.0",
+  "version": "0.26.0",
   "notes": [
-    "Partner rules: every workspace has its own rules on top of the Parto standard (accepted values and findings, value synonyms, error lessons). Every member uses them for the workspace's customers; only the owner and admins change them. Open them with “Partner rules” on the workspace card under Cloud sync.",
-    "Learning in a workspace: admins can choose “All customers of the workspace” in Approve and learn and when marking an error solved. Other members learn for the customer or the environment only, and their own “all my customers” rules do not count for workspace customers, so everyone checks them the same way.",
-    "“Copy from my own rules…” hands chosen entries of your own standard to the workspace, one by one. A rules file changed by anyone other than the owner or an admin is ignored.",
-    "Customer access: on an interface's Versions & sign-off tab, “Share interfaces…” gives named people of the customer, its middleware provider or its SAP team access to chosen interfaces only, with an end date. Each person uses a customer seat of the licence; on the end date the access is removed.",
-    "Sides: Coupa columns, transformation and target columns each belong to the partner, the customer, the middleware provider or the SAP / ERP team, and single rows can belong to one side. People change only their side and comment on the rest.",
-    "The people open “Shared interfaces” in their own Parto Payload: mapping with their side editable, comments, status and approval, payloads to copy, and a payload test on their device. Their changes come back under “Review changes” one by one, and you choose what to take over. Changes outside their side, or to values you changed in the meantime, are not ticked. What you take over is logged with their name and recorded as a revision."
+    "Approvals by e-mail: on the Overview tab of an integration project, “Request by e-mail…” sends the design to one named person who needs no access to Parto Payload. The app writes a ready e-mail (Outlook opens it as a draft) with the document of the current version attached, an approval code and a checksum of the document.",
+    "The approver clicks “Approve” or “Reject” in the e-mail or at the top of the attached document; the mail program opens with the answer ready. Rejecting needs a reason: in the document the Reject button only works once a reason is written, and the app records a rejection only with its reason.",
+    "“Record e-mail answer…”: drop the answer (.eml or .msg) or paste it. The app reads code, sender, date, decision and reason, checks them against the request and shows what it found; the approval is recorded only when you confirm. It appears under Approvals and in the revision history, and the document as sent plus the answer are kept as evidence.",
+    "No link and no server: the document travels only by e-mail to the address you enter. One-click buttons that record directly in the app follow with the licence service."
   ],
-  "builtAt": "2026-11-29T07:47:23.593Z"
+  "builtAt": "2026-11-29T08:13:29.415Z"
 }
