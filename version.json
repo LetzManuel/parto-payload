@@ -1,12 +1,10 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "notes": [
-    "Partner workspaces (Cloud sync page): create a workspace, a folder in your company's OneDrive or SharePoint, and invite named colleagues with a role: Admin, Approver, Editor or Reader. Microsoft sends the invitation and the person must sign in with that address. The app never creates public or company-wide links, and it shows and lets you remove such links if someone made one by hand in OneDrive.",
-    "Move a customer into a workspace: the customer, its Test and PROD environments, files and integration project then sync into the workspace folder, and the members see them in their app. Your own “all my customers” knowledge, lessons, tables and settings are never shared and cannot be changed by members.",
-    "Readers can look, check and export, but nothing they change is saved or synced; the app says so.",
-    "Licences: a workspace has as many members as its licence from Parto allows (checked offline with Parto's signature, bound to the partner's Microsoft tenant, with an end date). Built so that a licence service can take over later without changes for the users.",
-    "Roles per customer: in a workspace, the owner or a partner admin decides for each member which customers they may change and with which role (Approver, Editor); all other customers are read only for that person. Only approvers of a customer can approve or reject its integration documents.",
-    "Customer review by Excel (Integrations › interface › Versions & sign-off): export chosen interfaces with their mapping, open points and transformation topics for the customer or their middleware / SAP provider. When the file comes back, every change is listed with old and new value; changes to values that were also changed here since the export are marked and not ticked. Ticked changes are taken over and documented as a revision with the reviewer as author."
+    "Licence model for partner workspaces: a licence now has partner users (people of your own company, by e-mail domain) and customer seats (people of a customer or of a provider such as middleware or SAP). The workspace card and the members list show how many of each are used.",
+    "Customer seats have an end date per person (“Customer seat until” when you invite, “Date…” in the members list). On that day the access ends: the owner's or an admin's app removes it, and everything stays with the partner.",
+    "An ended or invalid licence never locks anyone out of their data: members can still look, check and export, but cannot change anything or invite people. The app warns 7 days before a licence ends.",
+    "Licences are not required yet. They are switched on once Parto publishes its licence key."
   ],
-  "builtAt": "2026-11-28T19:44:19.498Z"
+  "builtAt": "2026-11-29T06:12:30.248Z"
 }
