@@ -1,10 +1,16 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "notes": [
-    "Approvals by e-mail: on the Overview tab of an integration project, “Request by e-mail…” sends the design to one named person who needs no access to Parto Payload. The app writes a ready e-mail (Outlook opens it as a draft) with the document of the current version attached, an approval code and a checksum of the document.",
-    "The approver clicks “Approve” or “Reject” in the e-mail or at the top of the attached document; the mail program opens with the answer ready. Rejecting needs a reason: in the document the Reject button only works once a reason is written, and the app records a rejection only with its reason.",
-    "“Record e-mail answer…”: drop the answer (.eml or .msg) or paste it. The app reads code, sender, date, decision and reason, checks them against the request and shows what it found; the approval is recorded only when you confirm. It appears under Approvals and in the revision history, and the document as sent plus the answer are kept as evidence.",
-    "No link and no server: the document travels only by e-mail to the address you enter. One-click buttons that record directly in the app follow with the licence service."
+    "Easy Forms: an empty Type* on a question (General Field) now says what Coupa does with it (\"Type* is a required field\") and why it happens: Coupa's own export leaves attachment questions without a type. Fix: remove the line and add the question in Coupa after the import.",
+    "Empty values in columns Coupa marks with * (Type*, Name*, Reporting Name*, ...) can no longer be ignored or learned away. They always block the export, also when the table definition was edited.",
+    "Ignored problems stay ignored only while their line is unchanged. Before, an ignored problem was tied to the row number, so after moving lines it could hide a problem on a different line.",
+    "Builder: every field shows its Coupa field name (the name Coupa uses in its error messages, e.g. bank_country_id). A name used more than once in the same form is marked orange with the count.",
+    "Builder: a quiet dashed line in the left margin connects a field with every field that depends on it (Conditional). The lines of the selected field are a little stronger.",
+    "Bank Country/Region has the Coupa field name bank_country_id, so duplicates of it are found with the name Coupa reports.",
+    "Export of Easy Forms with several forms: all forms in one file, each form as its own file, or only one form. Forms without problems can be exported while another form still has problems.",
+    "Table › All lines: every line has a Delete button (✕). Deleting a Form line asks first, because it deletes the whole form. Undo brings lines back.",
+    "Builder: the \"✓ done\" badge no longer covers the Duplicate and Delete buttons of done lines.",
+    "Easy Forms: a question type \"Attachment\" gets a warning, because Coupa's CSV import does not list it."
   ],
-  "builtAt": "2026-11-29T08:13:29.415Z"
+  "builtAt": "2026-11-30T11:50:13.926Z"
 }
