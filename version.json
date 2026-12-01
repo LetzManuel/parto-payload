@@ -1,16 +1,11 @@
 {
-  "version": "0.27.0",
+  "version": "0.27.1",
   "notes": [
-    "Easy Forms: an empty Type* on a question (General Field) now says what Coupa does with it (\"Type* is a required field\") and why it happens: Coupa's own export leaves attachment questions without a type. Fix: remove the line and add the question in Coupa after the import.",
-    "Empty values in columns Coupa marks with * (Type*, Name*, Reporting Name*, ...) can no longer be ignored or learned away. They always block the export, also when the table definition was edited.",
-    "Ignored problems stay ignored only while their line is unchanged. Before, an ignored problem was tied to the row number, so after moving lines it could hide a problem on a different line.",
-    "Builder: every field shows its Coupa field name (the name Coupa uses in its error messages, e.g. bank_country_id). A name used more than once in the same form is marked orange with the count.",
-    "Builder: a quiet dashed line in the left margin connects a field with every field that depends on it (Conditional). The lines of the selected field are a little stronger.",
-    "Bank Country/Region has the Coupa field name bank_country_id, so duplicates of it are found with the name Coupa reports.",
-    "Export of Easy Forms with several forms: all forms in one file, each form as its own file, or only one form. Forms without problems can be exported while another form still has problems.",
-    "Table › All lines: every line has a Delete button (✕). Deleting a Form line asks first, because it deletes the whole form. Undo brings lines back.",
-    "Builder: the \"✓ done\" badge no longer covers the Duplicate and Delete buttons of done lines.",
-    "Easy Forms: a question type \"Attachment\" gets a warning, because Coupa's CSV import does not list it."
+    "Integration docs: add a customer logo under Integrations › Branding. It sits on the cover next to the brand logo (your company or a partner) and is saved and synced with the customer.",
+    "Every printed page (PDF) shows \"Page X of Y\" at the bottom right and the footer line at the bottom left. Word exports get a real page footer with the page number too.",
+    "Every document keeps a small Parto Payload mark: at the top right of each printed page and \"Created with Parto Payload\" at the end of HTML and e-mail versions.",
+    "Brand logos can be removed again (Remove logo).",
+    "PDF: table headers and colour bands now print in colour without having to tick \"Background graphics\" in the print dialog."
   ],
-  "builtAt": "2026-11-30T11:50:13.926Z"
+  "builtAt": "2026-12-01T08:34:44.697Z"
 }
