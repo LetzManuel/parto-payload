@@ -1,9 +1,7 @@
 {
-  "version": "0.28.0",
+  "version": "0.28.1",
   "notes": [
-    "Licences are now switched on for partner workspaces. A workspace needs a licence from Parto for its members (partner users and customer seats); the owner pastes it under Cloud sync › Members › Licence….",
-    "Without a valid licence nobody loses anything: members can still open, check and export, but cannot change anything or invite people. Working on your own, without a workspace, needs no licence.",
-    "Licences or more seats: office@parto.at."
+    "Customer access to interfaces uses customer seats of a licence, so it now needs the customer to be in a licensed partner workspace. Before, customer access for a customer outside a workspace was not counted."
   ],
-  "builtAt": "2026-12-01T12:51:05.475Z"
+  "builtAt": "2026-12-01T13:42:26.852Z"
 }
