@@ -1,7 +1,10 @@
 {
-  "version": "0.28.3",
+  "version": "0.28.5",
   "notes": [
-    "Easy Forms: the same field may now be used twice in a form when the two copies sit on pages that can never be shown together. The check counts the condition of the Page Break above a field as well as the field's own condition, so two pages that depend on the same question with different answers may hold the same field (e.g. Shipping Terms)."
+    "Easy Forms Builder: subforms can now be picked instead of typed. The palette lists every subform of this customer environment under Subforms (from the open file, from other library files incl. imported CSVs, and names used before); the Subform name field offers the same list.",
+    "A misspelled subform name (\"Kontackte\", different upper/lower case) is now an error with a one-click fix to the exact name.",
+    "\"Copy subform into this file\" copies a subform form from a library file into the open file, placed before the form that uses it, so both import together. Form ID and Widget Ids are kept.",
+    "Preview shows the fields of a subform that sits in another library file."
   ],
-  "builtAt": "2026-12-01T14:50:35.957Z"
+  "builtAt": "2026-12-01T14:59:41.989Z"
 }
