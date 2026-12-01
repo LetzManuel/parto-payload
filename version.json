@@ -1,7 +1,7 @@
 {
-  "version": "0.28.1",
+  "version": "0.28.3",
   "notes": [
-    "Customer access to interfaces uses customer seats of a licence, so it now needs the customer to be in a licensed partner workspace. Before, customer access for a customer outside a workspace was not counted."
+    "Easy Forms: the same field may now be used twice in a form when the two copies sit on pages that can never be shown together. The check counts the condition of the Page Break above a field as well as the field's own condition, so two pages that depend on the same question with different answers may hold the same field (e.g. Shipping Terms)."
   ],
-  "builtAt": "2026-12-01T13:42:26.852Z"
+  "builtAt": "2026-12-01T14:50:35.957Z"
 }
