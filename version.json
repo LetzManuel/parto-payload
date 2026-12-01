@@ -1,11 +1,9 @@
 {
-  "version": "0.27.1",
+  "version": "0.28.0",
   "notes": [
-    "Integration docs: add a customer logo under Integrations › Branding. It sits on the cover next to the brand logo (your company or a partner) and is saved and synced with the customer.",
-    "Every printed page (PDF) shows \"Page X of Y\" at the bottom right and the footer line at the bottom left. Word exports get a real page footer with the page number too.",
-    "Every document keeps a small Parto Payload mark: at the top right of each printed page and \"Created with Parto Payload\" at the end of HTML and e-mail versions.",
-    "Brand logos can be removed again (Remove logo).",
-    "PDF: table headers and colour bands now print in colour without having to tick \"Background graphics\" in the print dialog."
+    "Licences are now switched on for partner workspaces. A workspace needs a licence from Parto for its members (partner users and customer seats); the owner pastes it under Cloud sync › Members › Licence….",
+    "Without a valid licence nobody loses anything: members can still open, check and export, but cannot change anything or invite people. Working on your own, without a workspace, needs no licence.",
+    "Licences or more seats: office@parto.at."
   ],
-  "builtAt": "2026-12-01T08:34:44.697Z"
+  "builtAt": "2026-12-01T12:51:05.475Z"
 }
