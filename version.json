@@ -1,9 +1,7 @@
 {
-  "version": "0.29.0",
+  "version": "0.29.2",
   "notes": [
-    "More room for the work: menus and panels fold away and stay folded on this device. At the right end of the Builder / Preview / Table tabs: ⟨ Fields (field list shows icons only), Panel ⟩ (Line / Problems panel becomes a thin strip, click it to open it again), ▴ Header (file header becomes one line with the problem counts, History and Export) and ⛶ Focus.",
-    "Focus (Ctrl+Shift+F) hides the top bar, the app menu, the file tabs and the header at once, so the form gets almost the whole screen. ✕ Exit focus or Ctrl+Shift+F brings everything back.",
-    "The app menu on the left can be folded to icons only with ⟨ Collapse menu at its end."
+    "Easy Forms: Coupa rejects the same field twice in a form when only the pages (Page Breaks) are conditional (\"used multiple times among widgets with the same conditional display\"). Each copy of the field needs its own condition on the same question with different answers. The check now says so again, and offers \"Copy the page condition to this field\" as a fix (Fix all applies it to every copy). Reverts the page rule of 0.28.3."
   ],
-  "builtAt": "2026-12-01T15:07:33.207Z"
+  "builtAt": "2026-12-02T08:34:17.962Z"
 }
