@@ -1,7 +1,8 @@
 {
-  "version": "0.30.2",
+  "version": "0.30.3",
   "notes": [
-    "Windows: a double-clicked CSV now opens right away. The app used to reopen your last file first and only then show the double-clicked one, which took long with big files. It also no longer installs an update in the middle of opening a file."
+    "Large files no longer freeze the app at start: a file with more than about 300,000 cells (for example 36,000 users × 110 columns) is not reopened automatically when the app starts. Open it from the Library when you need it.",
+    "Large plain files (more than 2,000 rows) open in Table instead of the Builder, which took seconds to draw them."
   ],
-  "builtAt": "2026-12-03T14:08:07.626Z"
+  "builtAt": "2026-12-03T14:29:43.802Z"
 }
