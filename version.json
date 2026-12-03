@@ -1,8 +1,7 @@
 {
-  "version": "0.30.3",
+  "version": "0.30.4",
   "notes": [
-    "Large files no longer freeze the app at start: a file with more than about 300,000 cells (for example 36,000 users × 110 columns) is not reopened automatically when the app starts. Open it from the Library when you need it.",
-    "Large plain files (more than 2,000 rows) open in Table instead of the Builder, which took seconds to draw them."
+    "Windows: CSV files opened with Parto Payload get a Payload document icon where Chrome supports file icons for installed apps (currently behind the Chrome flag \"File Handling Icons\"). Reinstall the app once to use it."
   ],
-  "builtAt": "2026-12-03T14:29:43.802Z"
+  "builtAt": "2026-12-03T14:42:15.745Z"
 }

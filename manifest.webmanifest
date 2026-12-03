@@ -32,8 +32,8 @@
       },
       "icons": [
         {
-          "src": "icon-192.png",
-          "sizes": "192x192",
+          "src": "icon-file-csv.png",
+          "sizes": "256x256",
           "type": "image/png"
         }
       ],
