@@ -1,7 +1,7 @@
 {
-  "version": "0.30.4",
+  "version": "0.30.5",
   "notes": [
-    "Windows: CSV files opened with Parto Payload get a Payload document icon where Chrome supports file icons for installed apps (currently behind the Chrome flag \"File Handling Icons\"). Reinstall the app once to use it."
+    "New guide \"Open CSV files with Parto Payload\": installs the app (with the browser's install button where possible) and shows, step by step, how to make Payload the app for .csv files on Windows, macOS or ChromeOS. It shows only the steps still open and marks them done once the first file arrived. Find it on Home (until it works) and under Import & check."
   ],
-  "builtAt": "2026-12-03T14:42:15.745Z"
+  "builtAt": "2026-12-03T15:04:50.773Z"
 }
