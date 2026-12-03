@@ -1195,7 +1195,7 @@ const U = {
   norm: (s) => String(s ?? '').toLowerCase().replace(/[\s_\-.]+/g, ' ').replace(/[^a-z0-9 ]/g, '').trim(),
   clone: (o) => JSON.parse(JSON.stringify(o)),
   plural: (n, w, pl) => n + ' ' + (n === 1 ? w : pl || w + 's'),
-  /** Coupa Test <-> PROD address: Test = PROD host with "-test" after the first name part (cabb-chemicals.com <-> cabb-chemicals-test.com, x.coupahost.com <-> x-test.coupahost.com). Keeps https:// and any path. '' when it cannot tell. */
+  /** Coupa Test <-> PROD address: Test = PROD host with "-test" after the first name part (acme.com <-> acme-test.com, x.coupahost.com <-> x-test.coupahost.com). Keeps https:// and any path. '' when it cannot tell. */
   coupaTwin(url, toTest) {
     const m = String(url ?? '').trim().match(/^([a-z][a-z0-9+.-]*:\/\/)?([^/?#:\s]+)(.*)$/i); if (!m) return '';
     const [, sch = '', host, rest] = m; const i = host.indexOf('.'); const lab = i < 0 ? host : host.slice(0, i); const tail = i < 0 ? '' : host.slice(i);
