@@ -1,7 +1,7 @@
 {
-  "version": "0.29.2",
+  "version": "0.29.3",
   "notes": [
-    "Easy Forms: Coupa rejects the same field twice in a form when only the pages (Page Breaks) are conditional (\"used multiple times among widgets with the same conditional display\"). Each copy of the field needs its own condition on the same question with different answers. The check now says so again, and offers \"Copy the page condition to this field\" as a fix (Fix all applies it to every copy). Reverts the page rule of 0.28.3."
+    "Add / Edit customer: type the Coupa Test or the PROD address and the other one is filled in for you (Test = PROD name with “-test”, e.g. customer.coupahost.com ↔ customer-test.coupahost.com, with or without https://). Both stay editable, and a value you typed yourself is never overwritten. The same works for the Coupa Test and PROD instance on an integration project’s Overview."
   ],
-  "builtAt": "2026-12-02T08:34:17.962Z"
+  "builtAt": "2026-12-03T08:05:29.816Z"
 }
