@@ -1,10 +1,7 @@
 {
-  "version": "0.30.0",
+  "version": "0.30.1",
   "notes": [
-    "Every file has an \"Error console\" button. It opens the Error console with that file already chosen: paste what Coupa showed after the import (the \"Error Generating Sample\" table or the error lines) and click Attach and explain.",
-    "Coupa's \"Row N\" is now matched correctly: Coupa counts CSV records with every header line, not the lines of the file (a hint text over several lines is one record). The app keeps the record list of every export, so it still finds the right line after you added or moved lines; choose which export Coupa checked.",
-    "Per error: what it means, the line it belongs to (\"Show the line\"), and the fixes the app can prepare: \"Fix this\" and \"Fix all like this\", always with a preview, nothing is changed on its own. Known now: \"'Attachment' widget is not supported\" (remove the line, add the question in Coupa after the import) and \"Type* '…' is invalid\" on an Object Field (the field, usually a custom field, does not exist in this environment).",
-    "Unknown error: \"Teach the fix…\" stores what it means and what the app should offer next time (remove the line, empty a column, set a column to a value), for this environment, this customer (default) or all your customers."
+    "Windows: Parto Payload can now open CSV files directly. After installing the app (or reinstalling it once), it appears under \"Open with\" for .csv, .tsv, .txt and .xlsx files and can be set as the default app for .csv. A double-clicked file opens the import dialog, where you choose the customer and Test or PROD as usual."
   ],
-  "builtAt": "2026-12-03T08:35:38.588Z"
+  "builtAt": "2026-12-03T13:59:35.955Z"
 }
