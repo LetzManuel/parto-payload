@@ -1,11 +1,11 @@
 {
-  "version": "0.34.0",
+  "version": "0.35.0",
   "notes": [
-    "Several integration projects per customer: pick the project at the top of Integrations or click \"New project\" (name, language, owner, go-live, purpose, systems). API filters stay shared across the customer's projects.",
-    "Every interface has a status: In build, In test, In approval or In production. It shows in the interface list, in the editor and in the exported documentation. Old statuses are converted (Draft → In build, In review and Approved → In approval, Live → In production).",
-    "Interfaces get a channel (CSV file, API JSON, API XML, cXML, IDoc or other file, or documentation only, e.g. SSO), a target go-live and linked input and output files from the Library, each with its own status.",
-    "Every file has \"Approve…\" and a \"Move to production\" switch in its header. The switch stays greyed out until this version is approved, then copies the file into the customer's PROD environment. Any change after the approval needs a new approval. Switching it off removes the PROD copy.",
-    "New \"Status dashboard\": all projects and interfaces by status, for this customer or all customers. Click a tile or a project to filter. \"PowerPoint for management\" downloads a few slides with key figures (customer names or codes, your choice). Nothing is published: only invited people see the dashboard."
+    "Selection to a new file: select records in the Table, in Table › All lines or in the Builder and click \"→ New file…\". Copy them into a new file, cut them out (Undo brings them back) or export only the selection. The new file keeps the header lines, line types, delimiter and settings.",
+    "Select like in Excel: \"Select all shown\" or Ctrl+A takes every row the filter or search shows, Ctrl+click on a row number leaves single rows out, \"Invert\" swaps the selection. Selected columns of a plain file can go into a new file too.",
+    "Table › All lines (files with several header lines): click a line number to select it, Shift for a range, Ctrl to add or leave out one line.",
+    "Builder: new \"Select\" menu (all lines of this form, all forms, every line, invert) and Ctrl+A.",
+    "Easy Forms stay importable: a selected Form takes all its lines along, and a field picked without its Form gets the Form line added (on a cut the form stays in the old file)."
   ],
-  "builtAt": "2026-12-04T04:34:52.713Z"
+  "builtAt": "2026-12-04T04:49:40.976Z"
 }
