@@ -1,8 +1,9 @@
 {
-  "version": "0.39.2",
+  "version": "0.39.3",
   "notes": [
-    "Export to CSV turns formulas into values: cells that still hold a formula (=…) get their result written into the file before the export (one Undo brings them back, the change log says how many). A formula the app cannot calculate stays and is listed by Validate.",
-    "Formulas left in cells (for example =50*2 or =IF(…) pasted from Excel) are now fixable from Validate: each one is listed as \"Looks like a formula\" with the fix \"Replace the formula by its result\". Fix this, Fix all like this, or Fix all errors and warnings for the whole file (every line type), always with a preview and one Undo. A formula the app cannot calculate stays in the list with the reason. Excel =\"…\" text wrappers are fixed as before."
+    "Big files are much faster to edit: after each change the app re-checks only the columns that changed, saves big tables in one piece and writes the change history with less work. A 36,000-row supplier list went from about 3 seconds of frozen page per edit to about 0.4 seconds.",
+    "ƒx Fill fills the column of the cell you are in. Before, it preselected the column picked last by its header, or column A.",
+    "Formulas are kept: a formula typed into a cell or used in ƒx Fill is remembered with the cell. Click the cell and the ƒx bar shows the formula again (also after closing the app); Enter there calculates it again. The file and the export keep the result, as Coupa needs it."
   ],
-  "builtAt": "2026-12-04T14:08:58.966Z"
+  "builtAt": "2026-12-04T15:22:05.497Z"
 }
