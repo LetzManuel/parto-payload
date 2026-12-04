@@ -1,8 +1,7 @@
 {
-  "version": "0.39.0",
+  "version": "0.39.1",
   "notes": [
-    "New Hilfe page (last entry in the menu): what is handled where, every page explained, how-tos for the most common tasks (new Easy Form, edit a Coupa export, solve import errors, Test to PROD, Excel to Coupa file), who owns which data, limits and keyboard shortcuts. Search box and table of contents.",
-    "New introduction like in Parto Projects: a small panel at the top right walks through the app in modules (Grundlagen, Dateien bearbeiten, Wissen und Regeln, Mapping, API und Integrationen, Team und Daten) with \"Seite öffnen\", \"Mehr in der Hilfe ›\", \"Modul überspringen\", Zurück / Weiter and \"Einführung nicht mehr anzeigen\". It starts once on the first visit; restart it any time on the Hilfe page."
+    "Hilfe and Einführung: how to change one column for all filtered rows at once (filter, click a cell of the column, ƒx Fill N rows… next to Undo, \"The N rows shown\", a value or a formula, Preview all changes, Fill N cells; one Undo reverts all). New how-to on the Hilfe page, a new step in the introduction (module Dateien bearbeiten) and a line in \"Was wird wo erledigt\"."
   ],
-  "builtAt": "2026-12-04T12:37:42.347Z"
+  "builtAt": "2026-12-04T13:54:08.496Z"
 }
