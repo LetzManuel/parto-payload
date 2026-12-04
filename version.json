@@ -1,8 +1,7 @@
 {
-  "version": "0.32.0",
+  "version": "0.32.1",
   "notes": [
-    "New page \"Filter & calls\": build Coupa API filters and GET calls by drag and drop. Start from one of the 43 Coupa standard filters (you get your own copy) or empty, drag fields from the resource's field list (catalog, standard filter, this environment's custom fields) onto Returned fields or Conditions, reorder chips by dragging, and see the calls with and without the saved filter, the field JSON for Setup › API Filters, the setup steps and the checks live. \"Try it on a GET response\" shows what the filter keeps. \"Save as call in Coupa API\" stores the GET call in Saved calls.",
-    "The filters are the same as in Integrations › API filters (no copies): each filter there has \"Open in Filter & calls\"."
+    "Fix: the info icon above the drop area on Import & check was shown huge in some browsers. It is small again."
   ],
-  "builtAt": "2026-12-04T03:52:45.573Z"
+  "builtAt": "2026-12-04T03:56:27.356Z"
 }
