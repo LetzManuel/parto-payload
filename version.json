@@ -1,11 +1,8 @@
 {
-  "version": "0.38.0",
+  "version": "0.39.0",
   "notes": [
-    "Mapping › Coupa splitter: an output can now be a Coupa file with line types (column A), where one source row becomes several records and lines, e.g. one dealer → a business entity with its address line, or a master contract plus one contract per brand column, each with its party lines.",
-    "Line types (header lines) come from a sample file, best a Coupa export or template of this environment (also German headers), or from a Coupa template of the catalog.",
-    "Record blocks: \"one record per source row\" or \"one record per column of …\" (columns become rows; #Column is the column name, #Value its value; empty cells can be skipped). Each block lists its lines; duplicate a line for a second party. Drag source columns onto a line's columns, or use a fixed value, ƒx formula, parameter or value list.",
-    "Checks between outputs: a column can be set to \"must exist in\" another output (e.g. the contract party must be a business entity of the first file). Missing values are errors with the source line, and the import order is shown.",
-    "Create sends the file through the normal import, so its line types are recognised and every line is checked; Download CSV/Excel writes the header lines first."
+    "New Hilfe page (last entry in the menu): what is handled where, every page explained, how-tos for the most common tasks (new Easy Form, edit a Coupa export, solve import errors, Test to PROD, Excel to Coupa file), who owns which data, limits and keyboard shortcuts. Search box and table of contents.",
+    "New introduction like in Parto Projects: a small panel at the top right walks through the app in modules (Grundlagen, Dateien bearbeiten, Wissen und Regeln, Mapping, API und Integrationen, Team und Daten) with \"Seite öffnen\", \"Mehr in der Hilfe ›\", \"Modul überspringen\", Zurück / Weiter and \"Einführung nicht mehr anzeigen\". It starts once on the first visit; restart it any time on the Hilfe page."
   ],
-  "builtAt": "2026-12-04T11:35:34.485Z"
+  "builtAt": "2026-12-04T12:37:42.347Z"
 }
