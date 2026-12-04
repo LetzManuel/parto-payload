@@ -1,7 +1,10 @@
 {
-  "version": "0.32.1",
+  "version": "0.33.0",
   "notes": [
-    "Fix: the info icon above the drop area on Import & check was shown huge in some browsers. It is small again."
+    "New \"{ } Code\" tab next to Table in every file: the file as JSON or XML (switch at the top). Files with a Coupa API show the API bodies, all others their records with column names. Copy, download, or click \"Edit code\", change it and \"Validate and apply\": the syntax is checked first (line and column) and the file changes only when the code is valid. Undo brings it back.",
+    "Every field shows its field name next to the name you see (Builder cards, Record form, Add fields), e.g. Supplier Number · supplier.number. The field name is the same in CSV, JSON and XML.",
+    "\"Add column\" is now \"Add fields\": every standard field of the table and the custom fields set up for this customer and environment, searchable by name or field name, several at once.",
+    "Outputs a file cannot have are greyed out in the output switch, with the reason (Easy Forms: no API JSON or XML)."
   ],
-  "builtAt": "2026-12-04T03:56:27.356Z"
+  "builtAt": "2026-12-04T04:02:25.828Z"
 }
