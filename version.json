@@ -1,8 +1,11 @@
 {
-  "version": "0.37.1",
+  "version": "0.38.0",
   "notes": [
-    "Mapping: ƒx button next to every formula opens the formula editor with the same 113 Excel functions (German or English) as ƒx Fill in the Table, the columns to click in, and a live test on the first rows.",
-    "Mapping: XLOOKUP / XVERWEIS (and VLOOKUP, COUNTIF …) into another input file of the same recipe: [Input name!Column]. Add the lookup file as a second input and leave \"use only the first input\"; lookup files and files of the workspace work too."
+    "Mapping › Coupa splitter: an output can now be a Coupa file with line types (column A), where one source row becomes several records and lines, e.g. one dealer → a business entity with its address line, or a master contract plus one contract per brand column, each with its party lines.",
+    "Line types (header lines) come from a sample file, best a Coupa export or template of this environment (also German headers), or from a Coupa template of the catalog.",
+    "Record blocks: \"one record per source row\" or \"one record per column of …\" (columns become rows; #Column is the column name, #Value its value; empty cells can be skipped). Each block lists its lines; duplicate a line for a second party. Drag source columns onto a line's columns, or use a fixed value, ƒx formula, parameter or value list.",
+    "Checks between outputs: a column can be set to \"must exist in\" another output (e.g. the contract party must be a business entity of the first file). Missing values are errors with the source line, and the import order is shown.",
+    "Create sends the file through the normal import, so its line types are recognised and every line is checked; Download CSV/Excel writes the header lines first."
   ],
-  "builtAt": "2026-12-04T11:16:03.398Z"
+  "builtAt": "2026-12-04T11:35:34.485Z"
 }
