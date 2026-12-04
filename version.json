@@ -1,7 +1,8 @@
 {
-  "version": "0.39.1",
+  "version": "0.39.2",
   "notes": [
-    "Hilfe and Einführung: how to change one column for all filtered rows at once (filter, click a cell of the column, ƒx Fill N rows… next to Undo, \"The N rows shown\", a value or a formula, Preview all changes, Fill N cells; one Undo reverts all). New how-to on the Hilfe page, a new step in the introduction (module Dateien bearbeiten) and a line in \"Was wird wo erledigt\"."
+    "Export to CSV turns formulas into values: cells that still hold a formula (=…) get their result written into the file before the export (one Undo brings them back, the change log says how many). A formula the app cannot calculate stays and is listed by Validate.",
+    "Formulas left in cells (for example =50*2 or =IF(…) pasted from Excel) are now fixable from Validate: each one is listed as \"Looks like a formula\" with the fix \"Replace the formula by its result\". Fix this, Fix all like this, or Fix all errors and warnings for the whole file (every line type), always with a preview and one Undo. A formula the app cannot calculate stays in the list with the reason. Excel =\"…\" text wrappers are fixed as before."
   ],
-  "builtAt": "2026-12-04T13:54:08.496Z"
+  "builtAt": "2026-12-04T14:08:58.966Z"
 }
