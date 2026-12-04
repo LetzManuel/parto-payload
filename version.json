@@ -1,8 +1,9 @@
 {
-  "version": "0.35.1",
+  "version": "0.36.0",
   "notes": [
-    "Every row number in the Table and in Table › All lines has its own selection box. The box next to it in All lines is the \"done\" mark and is now labelled \"done\".",
-    "\"→ New file…\" is always visible: in the bar above the Table and All lines, in the Builder toolbar and in the file tab menu (▾). With nothing selected it takes every row or line shown, so a filter alone is enough."
+    "Export folder per customer: under Customers › Edit, link a folder on this PC (any Explorer folder, also synced OneDrive or SharePoint folders), for all environments or separately for Test and PROD. Every export then opens the \"Save as\" dialog already in that folder; you can still go into subfolders and change the name.",
+    "When several files are exported at once, the browser allows only one dialog per click: the next files wait in a small bar at the bottom right with \"Save…\" (or \"To Downloads\" for the rest).",
+    "The link is kept on this PC only. On another PC the customer card shows the folder name from the other device and a \"Link it here\" button. Phones and browsers without folder access keep saving to Downloads."
   ],
-  "builtAt": "2026-12-04T05:14:36.511Z"
+  "builtAt": "2026-12-04T05:30:27.583Z"
 }
