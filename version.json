@@ -1,13 +1,8 @@
 {
-  "version": "0.37.0",
+  "version": "0.37.1",
   "notes": [
-    "New page Mapping: turn any Excel or CSV into new files by drag and drop. Drag a source column onto an output column, or onto \"new column\" to take it over with its name.",
-    "Several files in: one below the other (columns matched by name) or side by side, matched by a key column (leading zeros ignored). Several files out: more than one output, and \"one file per value\" of a column.",
-    "Per output column: a source column, a fixed value, an ƒx formula (German or English Excel functions), a parameter you type in before each run (e.g. a start date), or a value list that translates values (e.g. Stk → EA, Veröffentlicht → Published).",
-    "Only rows where …: filter conditions or a formula. A header line further down (title rows above it) is found by a column name.",
-    "Output as a free Excel/CSV (columns typed or taken from a sample file) or as a Coupa table: created Coupa files are checked like any imported file. Preview with 10 sample rows and the source line of each row.",
-    "Saved as a recipe with the customer: apply it again next time, or Duplicate it and change it slightly. Export a recipe as a file (also \"structure only\", without fixed values and value lists) to use it on another computer or in another Parto app.",
-    "Input files are read on this device and kept only while the page is open; nothing is stored until you create the files."
+    "Mapping: ƒx button next to every formula opens the formula editor with the same 113 Excel functions (German or English) as ƒx Fill in the Table, the columns to click in, and a live test on the first rows.",
+    "Mapping: XLOOKUP / XVERWEIS (and VLOOKUP, COUNTIF …) into another input file of the same recipe: [Input name!Column]. Add the lookup file as a second input and leave \"use only the first input\"; lookup files and files of the workspace work too."
   ],
-  "builtAt": "2026-12-04T10:48:07.201Z"
+  "builtAt": "2026-12-04T11:16:03.398Z"
 }
