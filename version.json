@@ -1,7 +1,8 @@
 {
-  "version": "0.30.6",
+  "version": "0.32.0",
   "notes": [
-    "New \"Search for updates\" link next to the version at the bottom left of the sidebar: checks payload.parto.at right away and installs a newer version at once. Your autosave is saved and synced first, so no data is lost. If you are up to date, it says so."
+    "New page \"Filter & calls\": build Coupa API filters and GET calls by drag and drop. Start from one of the 43 Coupa standard filters (you get your own copy) or empty, drag fields from the resource's field list (catalog, standard filter, this environment's custom fields) onto Returned fields or Conditions, reorder chips by dragging, and see the calls with and without the saved filter, the field JSON for Setup › API Filters, the setup steps and the checks live. \"Try it on a GET response\" shows what the filter keeps. \"Save as call in Coupa API\" stores the GET call in Saved calls.",
+    "The filters are the same as in Integrations › API filters (no copies): each filter there has \"Open in Filter & calls\"."
   ],
-  "builtAt": "2026-12-04T03:20:40.415Z"
+  "builtAt": "2026-12-04T03:52:45.573Z"
 }
