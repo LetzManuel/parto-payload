@@ -1,7 +1,7 @@
 {
-  "version": "0.30.5",
+  "version": "0.30.6",
   "notes": [
-    "New guide \"Open CSV files with Parto Payload\": installs the app (with the browser's install button where possible) and shows, step by step, how to make Payload the app for .csv files on Windows, macOS or ChromeOS. It shows only the steps still open and marks them done once the first file arrived. Find it on Home (until it works) and under Import & check."
+    "New \"Search for updates\" link next to the version at the bottom left of the sidebar: checks payload.parto.at right away and installs a newer version at once. Your autosave is saved and synced first, so no data is lost. If you are up to date, it says so."
   ],
-  "builtAt": "2026-12-03T15:04:50.773Z"
+  "builtAt": "2026-12-04T03:20:40.415Z"
 }
