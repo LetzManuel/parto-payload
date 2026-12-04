@@ -1,11 +1,8 @@
 {
-  "version": "0.35.0",
+  "version": "0.35.1",
   "notes": [
-    "Selection to a new file: select records in the Table, in Table › All lines or in the Builder and click \"→ New file…\". Copy them into a new file, cut them out (Undo brings them back) or export only the selection. The new file keeps the header lines, line types, delimiter and settings.",
-    "Select like in Excel: \"Select all shown\" or Ctrl+A takes every row the filter or search shows, Ctrl+click on a row number leaves single rows out, \"Invert\" swaps the selection. Selected columns of a plain file can go into a new file too.",
-    "Table › All lines (files with several header lines): click a line number to select it, Shift for a range, Ctrl to add or leave out one line.",
-    "Builder: new \"Select\" menu (all lines of this form, all forms, every line, invert) and Ctrl+A.",
-    "Easy Forms stay importable: a selected Form takes all its lines along, and a field picked without its Form gets the Form line added (on a cut the form stays in the old file)."
+    "Every row number in the Table and in Table › All lines has its own selection box. The box next to it in All lines is the \"done\" mark and is now labelled \"done\".",
+    "\"→ New file…\" is always visible: in the bar above the Table and All lines, in the Builder toolbar and in the file tab menu (▾). With nothing selected it takes every row or line shown, so a filter alone is enough."
   ],
-  "builtAt": "2026-12-04T04:49:40.976Z"
+  "builtAt": "2026-12-04T05:14:36.511Z"
 }
