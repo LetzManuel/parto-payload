@@ -1,10 +1,11 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "notes": [
-    "New \"{ } Code\" tab next to Table in every file: the file as JSON or XML (switch at the top). Files with a Coupa API show the API bodies, all others their records with column names. Copy, download, or click \"Edit code\", change it and \"Validate and apply\": the syntax is checked first (line and column) and the file changes only when the code is valid. Undo brings it back.",
-    "Every field shows its field name next to the name you see (Builder cards, Record form, Add fields), e.g. Supplier Number · supplier.number. The field name is the same in CSV, JSON and XML.",
-    "\"Add column\" is now \"Add fields\": every standard field of the table and the custom fields set up for this customer and environment, searchable by name or field name, several at once.",
-    "Outputs a file cannot have are greyed out in the output switch, with the reason (Easy Forms: no API JSON or XML)."
+    "Several integration projects per customer: pick the project at the top of Integrations or click \"New project\" (name, language, owner, go-live, purpose, systems). API filters stay shared across the customer's projects.",
+    "Every interface has a status: In build, In test, In approval or In production. It shows in the interface list, in the editor and in the exported documentation. Old statuses are converted (Draft → In build, In review and Approved → In approval, Live → In production).",
+    "Interfaces get a channel (CSV file, API JSON, API XML, cXML, IDoc or other file, or documentation only, e.g. SSO), a target go-live and linked input and output files from the Library, each with its own status.",
+    "Every file has \"Approve…\" and a \"Move to production\" switch in its header. The switch stays greyed out until this version is approved, then copies the file into the customer's PROD environment. Any change after the approval needs a new approval. Switching it off removes the PROD copy.",
+    "New \"Status dashboard\": all projects and interfaces by status, for this customer or all customers. Click a tile or a project to filter. \"PowerPoint for management\" downloads a few slides with key figures (customer names or codes, your choice). Nothing is published: only invited people see the dashboard."
   ],
-  "builtAt": "2026-12-04T04:02:25.828Z"
+  "builtAt": "2026-12-04T04:34:52.713Z"
 }
