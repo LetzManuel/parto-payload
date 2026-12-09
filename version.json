@@ -1,11 +1,12 @@
 {
-  "version": "0.44.0",
+  "version": "0.45.0",
   "notes": [
-    "Output as IDoc and cXML: in Test data, \"Output as…\" shows what the target receives as JSON, XML, CSV, SAP IDoc (XML or flat file) or cXML, to copy or download. IDoc XML has the EDI_DC40 control record and nests segments under their parent; the flat file has the 524-character control record and 1063-character data records.",
-    "Every table can be exported: Systems › a table › \"Export as…\" writes an empty sample in any of these formats, or the IDoc documentation in WE60 parser format.",
-    "Built-in IDoc tables for SAP systems: ORDERS05, INVOIC02 and CREMAS05 (main segments). For exact flat-file positions, load the full WE60 documentation of your IDoc type; the import now keeps segment levels, parents and repetitions.",
-    "New system kind \"cXML partner (supplier network)\" with the cXML documents OrderRequest, ConfirmationRequest, ShipNoticeRequest and InvoiceDetailRequest as tables, ready as source or target. cXML output comes with the envelope (From, To, Sender); identities and the shared secret stay placeholders.",
-    "Constants and header values in line segments (e.g. a qualifier in E1EDP19) are repeated on every line."
+    "System catalog (Integrations › System catalog): every system with standard tables is a fixed choice in every project. Built in: Coupa (API resources, CSV tables) and SAP (S/4HANA, S/4HANA Cloud, ECC 6.0 with 16 standard tables). Add system now starts from the catalog.",
+    "Private catalog: Systems › Save to catalog keeps a system's tables and fields (structure only, never values) in your own catalog, synced across your devices and never public. A system loaded from a file (e.g. Oracle) becomes a fixed choice for every project; additions to SAP are kept as private additions. Update from catalog adds new tables and fields to a project system.",
+    "Custom fields for every system: each table of SAP, Oracle or any other system has its own custom fields with type, length and values, kept per customer and environment (Test/PROD) like Coupa custom fields. Copy them to the other environment. They appear in the visual mapper, the Mapping tab and the checks. Coupa API custom fields per resource are kept in the catalog and appear as custom_fields.<name>.",
+    "Test and PROD landscape: every system now has its Test and PROD instance (e.g. Coupa Test ↔ SAP Q system QAS, Coupa PROD ↔ SAP PRD). The Systems tab shows both landscapes, and the documentation lists them in the system landscape table.",
+    "Under the hood: the SAP field library moved into a system pack (one data file per system), so Oracle, Microsoft and Ivalua can follow as packs.",
+    "Standards from your library bring their mapping tables along: every value map a standard refers to is created in the project (empty, because the values belong to the customer), so the documentation already lists it."
   ],
-  "builtAt": "2026-12-09T07:58:15.723Z"
+  "builtAt": "2026-12-09T08:59:19.393Z"
 }
