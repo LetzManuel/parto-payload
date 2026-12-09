@@ -1,13 +1,13 @@
 {
-  "version": "0.41.0",
+  "version": "0.42.0",
   "notes": [
-    "Visual mapper: formula on every connection. Pick the rule \"Formula (ƒx)\" or drag another field of A onto a connection: Excel functions in German or English (WENN, XVERWEIS, TEXT, DATUM …, the same as ƒx Fill), several source fields per target field, and a live result for sample values you type in.",
-    "Value maps right on the connection: create or pick the map there, add, paste or load the pairs from a CSV or Excel file, and choose what happens with values that are not in the table.",
-    "Middleware between A and B (e.g. SAP Integration Suite / CPI, Boomi): choose it above the mapper; per connection \"Runs in\" says whether the source, the middleware or the target does the transformation. It is marked on the connection and written into the documentation.",
-    "Re-point a connection without deleting it: click it and drag another field onto the A or B slot in the bar (or type its name). Rule, formula, value map and logic stay.",
-    "The Mapping table and Flow, trigger & filters of the same interface open as panels under the visual mapper; a change shows everywhere at once.",
-    "Table A and table B scroll on their own; the lines follow, and a line to a field out of view ends dashed at the edge.",
-    "Jump back and forth: ◎ on every row of the Mapping table opens that connection in the visual mapper and scrolls both tables to its fields; \"In table\" on a selected connection shows its row in the Mapping table. Both views edit the same mapping."
+    "Storyboard: the integration told as numbered scenes, like a film. Drag a table of any system (or a middleware) onto the board, drop the target table onto the scene, and continue from ✓ success, ✗ error or ½ partly to the next scenes: chains and fan-out to several targets. Each scene opens in the visual mapper.",
+    "Answers are tables too: what the target system sends back (document number, IDoc status, errors …) is \"↩ Answer of …\" and the source of later scenes. Load its structure from a file or paste the fields.",
+    "Big board: zoom at the pointer with the mouse wheel, trackpad or two fingers, drag the empty board to move, Fit, minimap, double-click a scene to zoom in.",
+    "Every system keeps one colour everywhere (storyboard, overview, mapper, documentation), a symbol for its kind, or your own logo.",
+    "Coupa as source: API filter right on the scene; error handling A (integration runs, history, errors), B (custom fields) or A + B, with the setup checklist. exported is set on success and on error; a retry only after someone sets it back to false.",
+    "Live checks: middleware bypassed, answer used before its scene has run, loops, scenes nobody reaches, mapping errors, no error path, filter misses a field, date into a number field. Fix, Approve or Ignore; nothing changes by itself.",
+    "Business view with plain sentences, detail view with the fields (click a field to see its path through all scenes), ▶ Play goes through the scenes one by one. The storyboard and its sentences are in the documentation and the management slides."
   ],
-  "builtAt": "2026-12-09T05:08:32.500Z"
+  "builtAt": "2026-12-09T06:30:38.919Z"
 }
