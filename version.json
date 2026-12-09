@@ -1,11 +1,11 @@
 {
-  "version": "0.43.0",
+  "version": "0.44.0",
   "notes": [
-    "22 built-in standard integrations to start from, learned from many ERP mapping workbooks: suppliers, supplier sites, remit-to addresses, users, G/L accounts, cost centres, WBS elements, internal orders, profit centres, exchange rates, payment terms, items, contracts into Coupa; purchase orders, goods receipts, invoices, okay-to-pay invoices and supplier information (SIM) out of Coupa; payments and goods receipts back into Coupa. Each brings its fields, rules, the answer of the target system and the error handling.",
-    "Only neutral content is built in: the Coupa fields several workbooks agree on and SAP standard tables. Fields not mapped yet are listed in the Mapping tab as open standard fields; the visual mapper shows only real connections.",
-    "Storyboard › + Template: insert a whole story (Procure-to-pay with SAP, Supplier onboarding) or one or more standards, one after the other after a scene's outcome, in parallel next to a scene, or as a separate branch. Standards from your own library work the same way.",
-    "Standard library › Import standards file: load your own private standards (for example from your mapping workbooks) into your library; they stay on your devices and in your sync, never in the app.",
-    "Fix: the Standard library page failed to show when your library held saved standards."
+    "Output as IDoc and cXML: in Test data, \"Output as…\" shows what the target receives as JSON, XML, CSV, SAP IDoc (XML or flat file) or cXML, to copy or download. IDoc XML has the EDI_DC40 control record and nests segments under their parent; the flat file has the 524-character control record and 1063-character data records.",
+    "Every table can be exported: Systems › a table › \"Export as…\" writes an empty sample in any of these formats, or the IDoc documentation in WE60 parser format.",
+    "Built-in IDoc tables for SAP systems: ORDERS05, INVOIC02 and CREMAS05 (main segments). For exact flat-file positions, load the full WE60 documentation of your IDoc type; the import now keeps segment levels, parents and repetitions.",
+    "New system kind \"cXML partner (supplier network)\" with the cXML documents OrderRequest, ConfirmationRequest, ShipNoticeRequest and InvoiceDetailRequest as tables, ready as source or target. cXML output comes with the envelope (From, To, Sender); identities and the shared secret stay placeholders.",
+    "Constants and header values in line segments (e.g. a qualifier in E1EDP19) are repeated on every line."
   ],
-  "builtAt": "2026-12-09T07:49:00.237Z"
+  "builtAt": "2026-12-09T07:58:15.723Z"
 }
