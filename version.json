@@ -1,10 +1,9 @@
 {
-  "version": "0.46.0",
+  "version": "0.46.1",
   "notes": [
-    "New system packs in the system catalog: Oracle (E-Business Suite and Fusion Cloud ERP), Microsoft Dynamics 365 (Finance & Supply Chain and Business Central) and Ivalua. Each brings its standard tables or entities with fields, types and lengths, its interfaces (REST/OData, open interfaces, FBDI, DMF, EAI), value lists, rules and known errors with fixes.",
-    "SAP pack much deeper: purchase requisition, company code, plant, storage location, purchasing org and group, material group, units, currencies, assets, accounting document and vendor open items; many more fields on supplier, purchase order, goods receipt, invoice and G/L account; IDoc MBGMCR03 and ALEAUD01 with segments; BAPI_PO_CREATE1 and BAPI_INCOMINGINVOICE_CREATE1 parameters; IDoc status, movement types, account assignment categories, Incoterms and more as value lists; ALPHA, date, currency-decimal and BAPI rules; common SAP posting errors with cause and fix.",
-    "All systems use the same object names (supplier, order, receipt, invoice, G/L account, payment terms, exchange rate …), so standards and mappings can be matched across systems automatically.",
-    "Ivalua does not publish its technical field names: its pack has the business fields; load the customer's EAI template to get the exact names."
+    "Oracle pack deeper: E-Business Suite open interfaces for suppliers (AP_SUPPLIERS_INT with sites and contacts), purchase orders (PO_HEADERS/LINES/DISTRIBUTIONS_INTERFACE with project fields and PO_INTERFACE_ERRORS), journals (GL_INTERFACE) and daily rates; Payables reject codes and PO import actions as value lists.",
+    "Dynamics 365 pack deeper: vendor bank accounts, general journal, vendor payments and settlement (F&O and Business Central), charges and sales tax, procurement categories; journal and matching rules and errors.",
+    "Outbound interfaces: the standard flow now sets exported = true on errors too and logs the error; after the fix, resend by setting exported = false."
   ],
-  "builtAt": "2026-12-09T09:16:57.716Z"
+  "builtAt": "2026-12-09T11:28:50.542Z"
 }
