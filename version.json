@@ -1,8 +1,11 @@
 {
-  "version": "0.42.1",
+  "version": "0.43.0",
   "notes": [
-    "Source and target can be any system on both sides: in the interface header and in the visual mapper you pick system and table for A and for B from all systems of the project, Coupa included. The direction follows by itself (System → Coupa, Coupa → System or System → System); connected fields, rules and logic stay.",
-    "The app menu on the left folds to icons with ☰ at the top left, now also on tablets and small laptop screens, so the mapper and the storyboard get the room."
+    "22 built-in standard integrations to start from, learned from many ERP mapping workbooks: suppliers, supplier sites, remit-to addresses, users, G/L accounts, cost centres, WBS elements, internal orders, profit centres, exchange rates, payment terms, items, contracts into Coupa; purchase orders, goods receipts, invoices, okay-to-pay invoices and supplier information (SIM) out of Coupa; payments and goods receipts back into Coupa. Each brings its fields, rules, the answer of the target system and the error handling.",
+    "Only neutral content is built in: the Coupa fields several workbooks agree on and SAP standard tables. Fields not mapped yet are listed in the Mapping tab as open standard fields; the visual mapper shows only real connections.",
+    "Storyboard › + Template: insert a whole story (Procure-to-pay with SAP, Supplier onboarding) or one or more standards, one after the other after a scene's outcome, in parallel next to a scene, or as a separate branch. Standards from your own library work the same way.",
+    "Standard library › Import standards file: load your own private standards (for example from your mapping workbooks) into your library; they stay on your devices and in your sync, never in the app.",
+    "Fix: the Standard library page failed to show when your library held saved standards."
   ],
-  "builtAt": "2026-12-09T07:03:58.529Z"
+  "builtAt": "2026-12-09T07:49:00.237Z"
 }
