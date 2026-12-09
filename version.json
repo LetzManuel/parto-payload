@@ -1,9 +1,8 @@
 {
-  "version": "0.47.5",
+  "version": "0.47.6",
   "notes": [
-    "Storyboard: the depth gauge on the right is a control too. Scroll over it to go one level in or out (landscape, interface, fields), or drag its yellow knob.",
-    "Formats not set by hand are read from the system and table (IDoc tables → IDoc, Coupa → JSON, cXML …) instead of showing “?”.",
-    "Updates: a new version always downloads fresh files, so “Update now” can no longer install the previous version from the browser cache."
+    "Storyboard: every interface card shows its status (In build, In test, In approval, In production) as a coloured badge; the Status switch also colours the frames and explains the colours. Swimlanes show the status with its colour too.",
+    "Storyboard: switching between Landscape, Swimlanes and Edit stops a running zoom flight and any pan or drag first, so the view can no longer get stuck."
   ],
-  "builtAt": "2026-12-09T15:02:24.834Z"
+  "builtAt": "2026-12-09T15:58:45.482Z"
 }
