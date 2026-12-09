@@ -1,8 +1,10 @@
 {
-  "version": "0.47.1",
+  "version": "0.47.3",
   "notes": [
-    "Inviting people (customer access and workspace members): when Microsoft refuses an invitation, the dialog now says why instead of “There was a problem sharing”, keeps what you typed and shows Microsoft's error code.",
-    "If Microsoft cannot invite a new guest automatically, share the folder by hand in OneDrive with that person (specific people, can edit) and press “Check and add”: the app finds the access and adds the person with side, role and end date. Links for anyone or the whole organisation are never accepted."
+    "Visual mapper: connection lines stay inside the mapper. Connections whose fields are scrolled out of view are counted as “N more connections above / below”; a click scrolls both sides.",
+    "“Zoom out: landscape” next to “All interfaces” leaves an interface with a visible zoom: from its fields to its card and out to the landscape of all interfaces.",
+    "With a middleware an interface has two channels: in (source → middleware) and out (middleware → target), each with its format, also in the documentation.",
+    "“More target systems” is now “Extra columns in the Excel export” and no longer offers the middleware or the interface's own systems."
   ],
-  "builtAt": "2026-12-09T12:20:56.488Z"
+  "builtAt": "2026-12-09T12:28:16.616Z"
 }
