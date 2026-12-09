@@ -1,11 +1,13 @@
 {
-  "version": "0.40.0",
+  "version": "0.41.0",
   "notes": [
-    "Visual mapper in every interface: structure A (source) on the left, structure B (target) on the right, fields grouped by segment. Drag a field onto a field of the other side to connect them; the line gets a rule in the middle (Direct, Value map, Constant, Date format …). Drag a rule onto a connection to change it, click it to edit value map, logic and need. \"⇄ Swap A and B\" turns source and target round. The Mapping tab shows the same as a table.",
-    "Coupa is now a system like any other, and every system and table can be the source or the target of an interface, also system to system without Coupa (e.g. SAP → Active Directory). Coupa's tables are its API resources.",
-    "Load systems and tables from files: Systems › \"New system from file…\" or \"Load tables from file…\", or \"Load structure…\" right in the mapper. Reads CSV, Excel (one table per sheet), JSON and XML/cXML samples, XSD, OpenAPI / JSON Schema and SAP IDoc documentation (WE60 parser format), with field types and lengths. Values of the file are not kept.",
-    "New Overview tab in Integrations: every system is a box, every interface an arrow coloured by its status. Drag systems in from the left, drag from ● onto another system to create an interface, drag a Library file onto an arrow to link it, click an arrow to open the interface. The picture also goes into the documentation.",
-    "Flow steps are dragged from a palette into the flow, and filter conditions are built by dragging fields onto them. \"Edit by drag and drop\" opens the interface's API filter in Filter & calls."
+    "Visual mapper: formula on every connection. Pick the rule \"Formula (ƒx)\" or drag another field of A onto a connection: Excel functions in German or English (WENN, XVERWEIS, TEXT, DATUM …, the same as ƒx Fill), several source fields per target field, and a live result for sample values you type in.",
+    "Value maps right on the connection: create or pick the map there, add, paste or load the pairs from a CSV or Excel file, and choose what happens with values that are not in the table.",
+    "Middleware between A and B (e.g. SAP Integration Suite / CPI, Boomi): choose it above the mapper; per connection \"Runs in\" says whether the source, the middleware or the target does the transformation. It is marked on the connection and written into the documentation.",
+    "Re-point a connection without deleting it: click it and drag another field onto the A or B slot in the bar (or type its name). Rule, formula, value map and logic stay.",
+    "The Mapping table and Flow, trigger & filters of the same interface open as panels under the visual mapper; a change shows everywhere at once.",
+    "Table A and table B scroll on their own; the lines follow, and a line to a field out of view ends dashed at the edge.",
+    "Jump back and forth: ◎ on every row of the Mapping table opens that connection in the visual mapper and scrolls both tables to its fields; \"In table\" on a selected connection shows its row in the Mapping table. Both views edit the same mapping."
   ],
-  "builtAt": "2026-12-09T04:11:08.483Z"
+  "builtAt": "2026-12-09T05:08:32.500Z"
 }
