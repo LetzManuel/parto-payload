@@ -1,12 +1,10 @@
 {
-  "version": "0.45.0",
+  "version": "0.46.0",
   "notes": [
-    "System catalog (Integrations › System catalog): every system with standard tables is a fixed choice in every project. Built in: Coupa (API resources, CSV tables) and SAP (S/4HANA, S/4HANA Cloud, ECC 6.0 with 16 standard tables). Add system now starts from the catalog.",
-    "Private catalog: Systems › Save to catalog keeps a system's tables and fields (structure only, never values) in your own catalog, synced across your devices and never public. A system loaded from a file (e.g. Oracle) becomes a fixed choice for every project; additions to SAP are kept as private additions. Update from catalog adds new tables and fields to a project system.",
-    "Custom fields for every system: each table of SAP, Oracle or any other system has its own custom fields with type, length and values, kept per customer and environment (Test/PROD) like Coupa custom fields. Copy them to the other environment. They appear in the visual mapper, the Mapping tab and the checks. Coupa API custom fields per resource are kept in the catalog and appear as custom_fields.<name>.",
-    "Test and PROD landscape: every system now has its Test and PROD instance (e.g. Coupa Test ↔ SAP Q system QAS, Coupa PROD ↔ SAP PRD). The Systems tab shows both landscapes, and the documentation lists them in the system landscape table.",
-    "Under the hood: the SAP field library moved into a system pack (one data file per system), so Oracle, Microsoft and Ivalua can follow as packs.",
-    "Standards from your library bring their mapping tables along: every value map a standard refers to is created in the project (empty, because the values belong to the customer), so the documentation already lists it."
+    "New system packs in the system catalog: Oracle (E-Business Suite and Fusion Cloud ERP), Microsoft Dynamics 365 (Finance & Supply Chain and Business Central) and Ivalua. Each brings its standard tables or entities with fields, types and lengths, its interfaces (REST/OData, open interfaces, FBDI, DMF, EAI), value lists, rules and known errors with fixes.",
+    "SAP pack much deeper: purchase requisition, company code, plant, storage location, purchasing org and group, material group, units, currencies, assets, accounting document and vendor open items; many more fields on supplier, purchase order, goods receipt, invoice and G/L account; IDoc MBGMCR03 and ALEAUD01 with segments; BAPI_PO_CREATE1 and BAPI_INCOMINGINVOICE_CREATE1 parameters; IDoc status, movement types, account assignment categories, Incoterms and more as value lists; ALPHA, date, currency-decimal and BAPI rules; common SAP posting errors with cause and fix.",
+    "All systems use the same object names (supplier, order, receipt, invoice, G/L account, payment terms, exchange rate …), so standards and mappings can be matched across systems automatically.",
+    "Ivalua does not publish its technical field names: its pack has the business fields; load the customer's EAI template to get the exact names."
   ],
-  "builtAt": "2026-12-09T08:59:19.393Z"
+  "builtAt": "2026-12-09T09:16:57.716Z"
 }
