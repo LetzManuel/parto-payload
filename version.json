@@ -1,7 +1,11 @@
 {
-  "version": "0.47.7",
+  "version": "0.48.0",
   "notes": [
-    "Exports into a linked customer folder: if a save dialog never answered, Excel, Word and HTML exports no longer wait invisibly. After 20 seconds the next export opens a new dialog; while one is open, the file waits in the bar at the bottom right with a message."
+    "Scenarios over the storyboard: processes with their own colour and description, e.g. “requisition from SAP” and “requisition in Coupa”. Steps are interfaces, actions in a system (no interface) or planned interfaces; each step can carry a variant such as the account assignment.",
+    "Landscape: pick a scenario to see its coloured line, numbered cards and variants; other cards fade. Cards show stripes for every scenario that uses them.",
+    "Swimlanes per scenario with direction on every arrow (e.g. SAP → Coupa), actions as round steps, missing interfaces dashed, and a scenario matrix: same interface, other data. All of it also in the documentation.",
+    "Links between interfaces carry field pairs (delivers → needs). Clicking a link text opens them with suggestions from markers, shared value maps and fields that refer to the other interface's object; nothing is applied by itself.",
+    "Swimlanes without scenarios also show the direction of each interface as a label on the arrow."
   ],
-  "builtAt": "2026-12-09T16:07:39.134Z"
+  "builtAt": "2026-12-09T19:10:22.567Z"
 }
