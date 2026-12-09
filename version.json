@@ -1,7 +1,9 @@
 {
-  "version": "0.47.4",
+  "version": "0.47.5",
   "notes": [
-    "Storyboard › Swimlanes: the same integration as lanes, one per system and middleware, the interfaces numbered in their order with channel and format on the arrows. Click an interface to open its mapping; print it in landscape or save it as a picture. The documentation shows the swimlanes after the landscape picture."
+    "Storyboard: the depth gauge on the right is a control too. Scroll over it to go one level in or out (landscape, interface, fields), or drag its yellow knob.",
+    "Formats not set by hand are read from the system and table (IDoc tables → IDoc, Coupa → JSON, cXML …) instead of showing “?”.",
+    "Updates: a new version always downloads fresh files, so “Update now” can no longer install the previous version from the browser cache."
   ],
-  "builtAt": "2026-12-09T12:34:27.106Z"
+  "builtAt": "2026-12-09T15:02:24.834Z"
 }
