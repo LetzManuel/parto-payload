@@ -1,13 +1,8 @@
 {
-  "version": "0.42.0",
+  "version": "0.42.1",
   "notes": [
-    "Storyboard: the integration told as numbered scenes, like a film. Drag a table of any system (or a middleware) onto the board, drop the target table onto the scene, and continue from ✓ success, ✗ error or ½ partly to the next scenes: chains and fan-out to several targets. Each scene opens in the visual mapper.",
-    "Answers are tables too: what the target system sends back (document number, IDoc status, errors …) is \"↩ Answer of …\" and the source of later scenes. Load its structure from a file or paste the fields.",
-    "Big board: zoom at the pointer with the mouse wheel, trackpad or two fingers, drag the empty board to move, Fit, minimap, double-click a scene to zoom in.",
-    "Every system keeps one colour everywhere (storyboard, overview, mapper, documentation), a symbol for its kind, or your own logo.",
-    "Coupa as source: API filter right on the scene; error handling A (integration runs, history, errors), B (custom fields) or A + B, with the setup checklist. exported is set on success and on error; a retry only after someone sets it back to false.",
-    "Live checks: middleware bypassed, answer used before its scene has run, loops, scenes nobody reaches, mapping errors, no error path, filter misses a field, date into a number field. Fix, Approve or Ignore; nothing changes by itself.",
-    "Business view with plain sentences, detail view with the fields (click a field to see its path through all scenes), ▶ Play goes through the scenes one by one. The storyboard and its sentences are in the documentation and the management slides."
+    "Source and target can be any system on both sides: in the interface header and in the visual mapper you pick system and table for A and for B from all systems of the project, Coupa included. The direction follows by itself (System → Coupa, Coupa → System or System → System); connected fields, rules and logic stay.",
+    "The app menu on the left folds to icons with ☰ at the top left, now also on tablets and small laptop screens, so the mapper and the storyboard get the room."
   ],
-  "builtAt": "2026-12-09T06:30:38.919Z"
+  "builtAt": "2026-12-09T07:03:58.529Z"
 }
