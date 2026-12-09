@@ -1,9 +1,11 @@
 {
-  "version": "0.39.3",
+  "version": "0.40.0",
   "notes": [
-    "Big files are much faster to edit: after each change the app re-checks only the columns that changed, saves big tables in one piece and writes the change history with less work. A 36,000-row supplier list went from about 3 seconds of frozen page per edit to about 0.4 seconds.",
-    "ƒx Fill fills the column of the cell you are in. Before, it preselected the column picked last by its header, or column A.",
-    "Formulas are kept: a formula typed into a cell or used in ƒx Fill is remembered with the cell. Click the cell and the ƒx bar shows the formula again (also after closing the app); Enter there calculates it again. The file and the export keep the result, as Coupa needs it."
+    "Visual mapper in every interface: structure A (source) on the left, structure B (target) on the right, fields grouped by segment. Drag a field onto a field of the other side to connect them; the line gets a rule in the middle (Direct, Value map, Constant, Date format …). Drag a rule onto a connection to change it, click it to edit value map, logic and need. \"⇄ Swap A and B\" turns source and target round. The Mapping tab shows the same as a table.",
+    "Coupa is now a system like any other, and every system and table can be the source or the target of an interface, also system to system without Coupa (e.g. SAP → Active Directory). Coupa's tables are its API resources.",
+    "Load systems and tables from files: Systems › \"New system from file…\" or \"Load tables from file…\", or \"Load structure…\" right in the mapper. Reads CSV, Excel (one table per sheet), JSON and XML/cXML samples, XSD, OpenAPI / JSON Schema and SAP IDoc documentation (WE60 parser format), with field types and lengths. Values of the file are not kept.",
+    "New Overview tab in Integrations: every system is a box, every interface an arrow coloured by its status. Drag systems in from the left, drag from ● onto another system to create an interface, drag a Library file onto an arrow to link it, click an arrow to open the interface. The picture also goes into the documentation.",
+    "Flow steps are dragged from a palette into the flow, and filter conditions are built by dragging fields onto them. \"Edit by drag and drop\" opens the interface's API filter in Filter & calls."
   ],
-  "builtAt": "2026-12-04T15:22:05.497Z"
+  "builtAt": "2026-12-09T04:11:08.483Z"
 }
