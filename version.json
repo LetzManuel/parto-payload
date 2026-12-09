@@ -1,11 +1,8 @@
 {
-  "version": "0.47.0",
+  "version": "0.47.1",
   "notes": [
-    "Storyboard opens on a zoom with three levels: the landscape of all interfaces, one interface (source left, target right, its steps in between) and its fields (source field, rule and value map, target field). Scroll or click to go in, Esc or the path bar to go out; links between interfaces carry a text you can edit.",
-    "Follow a marker: pick e.g. the supplier number, material, requisition or order number and see it coloured and numbered through every interface that carries it, down to the field rows. Define your own markers with ✎.",
-    "Project middleware: one choice sets e.g. Seeburger for all interfaces of a project, new interfaces get it automatically. Exceptions per interface (another middleware or direct), format in and out per interface (e.g. JSON in, IDoc out), shown on the card, in the interface and in the documentation.",
-    "The Overview tab is gone: status colours, creating an interface by dragging one system onto another, linking files and the landscape picture in the documentation now live in the Storyboard.",
-    "+ Middleware in the Storyboard offers the middleware of the system catalog (SAP NetWeaver PI/PO, Seeburger …). Loading a table from an OData answer (SuccessFactors, S/4, Dynamics) drops the envelope and technical keys, so fields are named e.g. userId."
+    "Inviting people (customer access and workspace members): when Microsoft refuses an invitation, the dialog now says why instead of “There was a problem sharing”, keeps what you typed and shows Microsoft's error code.",
+    "If Microsoft cannot invite a new guest automatically, share the folder by hand in OneDrive with that person (specific people, can edit) and press “Check and add”: the app finds the access and adds the person with side, role and end date. Links for anyone or the whole organisation are never accepted."
   ],
-  "builtAt": "2026-12-09T12:15:49.094Z"
+  "builtAt": "2026-12-09T12:20:56.488Z"
 }
