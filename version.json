@@ -1,8 +1,7 @@
 {
-  "version": "0.47.6",
+  "version": "0.47.7",
   "notes": [
-    "Storyboard: every interface card shows its status (In build, In test, In approval, In production) as a coloured badge; the Status switch also colours the frames and explains the colours. Swimlanes show the status with its colour too.",
-    "Storyboard: switching between Landscape, Swimlanes and Edit stops a running zoom flight and any pan or drag first, so the view can no longer get stuck."
+    "Exports into a linked customer folder: if a save dialog never answered, Excel, Word and HTML exports no longer wait invisibly. After 20 seconds the next export opens a new dialog; while one is open, the file waits in the bar at the bottom right with a message."
   ],
-  "builtAt": "2026-12-09T15:58:45.482Z"
+  "builtAt": "2026-12-09T16:07:39.134Z"
 }
