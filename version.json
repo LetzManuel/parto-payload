@@ -1,8 +1,8 @@
 {
-  "version": "0.51.0",
+  "version": "0.52.0",
   "notes": [
-    "Master data and transactional data: every interface is marked ▣ master data or ⇄ transactional data (detected, changeable under “Data type” in the interface header). Master data cards are tinted, the storyboard shows a legend, step lists and the scenario matrix carry the mark, and the documentation splits the interface overview into both groups with a short explanation.",
-    "Decisions: when an interface continues on two or more paths, a ◆ appears at the fork with its question (e.g. “Where is the goods receipt booked?”), each path gets its condition. Click the ◆ or the line text to edit. Step lists show the condition, the documentation gets a “Decisions” table. Master data fan-outs are dependencies, not decisions."
+    "Payload per scene: every interface card in the storyboard (landscape and Edit) has a ⬇ button. It shows what the target system receives in its format (JSON, XML, CSV, IDoc XML or flat file, cXML), from the first saved sample of the interface or else from the mapping, to copy or download.",
+    "Payloads per scenario: “⬇ Payloads (ZIP)” in the scenario bar downloads all payloads of the chosen scenario in one ZIP, numbered like its steps, with a README listing every step and where its data came from."
   ],
-  "builtAt": "2026-12-10T07:28:29.726Z"
+  "builtAt": "2026-12-10T08:13:35.321Z"
 }
