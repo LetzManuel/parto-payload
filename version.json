@@ -1,7 +1,7 @@
 {
-  "version": "0.54.0",
+  "version": "0.55.0",
   "notes": [
-    "Documentation: “Feedback to the source system” and the error handling are now one chapter, “Feedback and error handling”. It opens with what can happen after a send (feedback to an external system, or the error shows up in Coupa and is handled there), then a table for every interface: where errors become visible, feedback to the source, who takes care, what happens then. Details per interface follow with the feedback table, the error handling text and the Coupa setup checklist; the storyboard steps point to this chapter."
+    "Approval requests are sent straight from the app: “✉ Send now” sends the e-mail from your Microsoft 365 mailbox (asked once for the Mail.Send permission; Payload never reads e-mails, the e-mail is kept in Sent Items). The e-mail has a button “Open the review page” that opens payload.parto.at/review.html with the encrypted design inside the link (it never reaches a server), plus the page attached as a fallback. The access code still goes separately. ✉ in the e-mail requests table sends again."
   ],
-  "builtAt": "2026-12-10T11:55:35.559Z"
+  "builtAt": "2026-12-10T12:04:58.504Z"
 }
