@@ -1,11 +1,9 @@
 {
-  "version": "0.49.0",
+  "version": "0.50.0",
   "notes": [
-    "Scenarios: suggestions for the typical cases under “+ Scenario”. Build procure-to-pay from blocks (requisition, purchase order, goods receipt, invoice, each in Coupa or the ERP), plus supplier from the ERP, supplier via SIM in Coupa, and master data. Existing interfaces are linked, missing ones show dashed as planned.",
-    "Shared sections (§): steps that are the same in several scenarios are kept once. “§↓” in the scenario editor turns everything from a step on into a section, “+ Shared section” reuses it, and per step you only change the variant or leave it out. Changing the section changes every scenario that uses it.",
-    "Scenarios in Edit mode: the scenario bar is there too, a round button on each card adds or removes it from the chosen scenario, and the scene panel sets its variant.",
-    "Duplicate a scenario, copy steps from another one, and save a scenario as your own template (private, for all your projects).",
-    "Documentation and swimlanes: every scenario as a plain numbered step list, shared sections drawn only once with who uses them, and the differences per scenario."
+    "New tab “Feedback” on every interface: what goes back to the source after a send. Choose A (integration runs, history, errors), B (custom fields on the record), A + B or an own solution, then map the answer of the target (document number, status, error text, or a fixed value) onto the targets, per success, error or always.",
+    "“Use the standard” fills in the usual rows for the choice, including exported = true on success and error. The choice is the same as the error handling of the interface's scenes in the storyboard.",
+    "Documentation: new chapter “Feedback to the source system” with the table of every interface."
   ],
-  "builtAt": "2026-12-10T05:24:45.626Z"
+  "builtAt": "2026-12-10T06:21:08.405Z"
 }
