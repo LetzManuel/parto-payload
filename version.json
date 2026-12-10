@@ -1,9 +1,8 @@
 {
-  "version": "0.50.0",
+  "version": "0.51.0",
   "notes": [
-    "New tab “Feedback” on every interface: what goes back to the source after a send. Choose A (integration runs, history, errors), B (custom fields on the record), A + B or an own solution, then map the answer of the target (document number, status, error text, or a fixed value) onto the targets, per success, error or always.",
-    "“Use the standard” fills in the usual rows for the choice, including exported = true on success and error. The choice is the same as the error handling of the interface's scenes in the storyboard.",
-    "Documentation: new chapter “Feedback to the source system” with the table of every interface."
+    "Master data and transactional data: every interface is marked ▣ master data or ⇄ transactional data (detected, changeable under “Data type” in the interface header). Master data cards are tinted, the storyboard shows a legend, step lists and the scenario matrix carry the mark, and the documentation splits the interface overview into both groups with a short explanation.",
+    "Decisions: when an interface continues on two or more paths, a ◆ appears at the fork with its question (e.g. “Where is the goods receipt booked?”), each path gets its condition. Click the ◆ or the line text to edit. Step lists show the condition, the documentation gets a “Decisions” table. Master data fan-outs are dependencies, not decisions."
   ],
-  "builtAt": "2026-12-10T06:21:08.405Z"
+  "builtAt": "2026-12-10T07:28:29.726Z"
 }
