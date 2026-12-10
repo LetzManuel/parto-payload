@@ -1,9 +1,7 @@
 {
-  "version": "0.53.1",
+  "version": "0.54.0",
   "notes": [
-    "Cloud sync is safer: changing “Folder in your OneDrive” asks first and explains that data in the old folder is not brought over. If many items on this device are missing in the OneDrive folder, the app asks before removing them from this device; Cancel keeps them and uploads them again. A OneDrive folder that cannot be read stops the sync instead of counting as empty.",
-    "Import backup: when the device holds a newer but different state, a new option “Use the backup as it is” replaces it too; the replaced state stays restorable under Change history.",
-    "Storyboard: the payload button sits small in the corner of each card and as “⬇ Payload” next to “Open” in the interface view; the master/transactional badge no longer covers the interface view."
+    "Documentation: “Feedback to the source system” and the error handling are now one chapter, “Feedback and error handling”. It opens with what can happen after a send (feedback to an external system, or the error shows up in Coupa and is handled there), then a table for every interface: where errors become visible, feedback to the source, who takes care, what happens then. Details per interface follow with the feedback table, the error handling text and the Coupa setup checklist; the storyboard steps point to this chapter."
   ],
-  "builtAt": "2026-12-10T10:21:47.515Z"
+  "builtAt": "2026-12-10T11:55:35.559Z"
 }
