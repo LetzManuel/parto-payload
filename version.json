@@ -1,8 +1,9 @@
 {
-  "version": "0.53.0",
+  "version": "0.53.1",
   "notes": [
-    "Interactive review page for approvals: “Request by e-mail…” now attaches the integration design as an encrypted page. The reviewer opens it in the browser with an access code you send separately (text message, Teams, call), folds chapters, searches, comments on any heading or table row with 💬, and approves or rejects with a reason. The answer comes back as an e-mail with numbered comments and their place.",
-    "“Record e-mail answer…” reads the comments too: each one becomes an open point at its interface, with reviewer and approval code. 🔑 in the e-mail requests table shows the access code again. Untick “Interactive review page” for the previous document with approval buttons."
+    "Cloud sync is safer: changing “Folder in your OneDrive” asks first and explains that data in the old folder is not brought over. If many items on this device are missing in the OneDrive folder, the app asks before removing them from this device; Cancel keeps them and uploads them again. A OneDrive folder that cannot be read stops the sync instead of counting as empty.",
+    "Import backup: when the device holds a newer but different state, a new option “Use the backup as it is” replaces it too; the replaced state stays restorable under Change history.",
+    "Storyboard: the payload button sits small in the corner of each card and as “⬇ Payload” next to “Open” in the interface view; the master/transactional badge no longer covers the interface view."
   ],
-  "builtAt": "2026-12-10T09:52:00.069Z"
+  "builtAt": "2026-12-10T10:21:47.515Z"
 }
