@@ -1,7 +1,7 @@
 {
-  "version": "0.55.0",
+  "version": "0.56.1",
   "notes": [
-    "Approval requests are sent straight from the app: “✉ Send now” sends the e-mail from your Microsoft 365 mailbox (asked once for the Mail.Send permission; Payload never reads e-mails, the e-mail is kept in Sent Items). The e-mail has a button “Open the review page” that opens payload.parto.at/review.html with the encrypted design inside the link (it never reaches a server), plus the page attached as a fallback. The access code still goes separately. ✉ in the e-mail requests table sends again."
+    "Cloud sync keeps your data safe when folders change: a folder renamed in OneDrive is followed on its own; if the folder is missing, sync stops and asks instead of starting an empty one; a new browser or a cleared browser storage looks for the folder that already holds your data (and asks if there are several) instead of using the old default “CSV Importer”. Changing the folder by hand now merges what is on this device into the new folder; nothing is deleted."
   ],
-  "builtAt": "2026-12-10T12:04:58.504Z"
+  "builtAt": "2026-12-11T11:13:28.617Z"
 }
