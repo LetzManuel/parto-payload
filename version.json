@@ -1,7 +1,8 @@
 {
-  "version": "0.56.1",
+  "version": "0.57.0",
   "notes": [
-    "Cloud sync keeps your data safe when folders change: a folder renamed in OneDrive is followed on its own; if the folder is missing, sync stops and asks instead of starting an empty one; a new browser or a cleared browser storage looks for the folder that already holds your data (and asks if there are several) instead of using the old default “CSV Importer”. Changing the folder by hand now merges what is on this device into the new folder; nothing is deleted."
+    "Project data: every integration project starts with a short questionnaire (tab “Project data”): customer logo, dates, people with function and access in the app (edit, comment, approve), systems with Test and PROD, five process questions, approval stages and customer documents. Start empty, from a previous project (structure only, never names, URLs or mapping values) or from a standard package. “Create the draft” builds the interfaces with prefilled mappings, the storyboard scenes and the procure-to-pay scenarios from the answers. Every step is a to-do list and turns green when its items are filled. Come back any time: changed answers show what is new or no longer needed; nothing is removed automatically. People with “Approve” become approvers; when the licence is too small, the app prepares the licence request.",
+    "Logbook: a new project tab shows every change in the project (interfaces, mappings, storyboard, approvals, systems, value maps, open points, project data), who, what and when, filterable by area, person and time."
   ],
-  "builtAt": "2026-12-11T11:13:28.617Z"
+  "builtAt": "2026-12-11T20:27:13.711Z"
 }

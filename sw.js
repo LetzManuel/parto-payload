@@ -1,5 +1,5 @@
-// Parto Payload 0.56.1. Caches only the app's own files, never data or Microsoft/Coupa traffic.
-const CACHE = 'coupa-forms-0.56.1-mxiw0xmo';
+// Parto Payload 0.57.0. Caches only the app's own files, never data or Microsoft/Coupa traffic.
+const CACHE = 'coupa-forms-0.57.0-mxjft1k5';
 const FILES = ["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","icon-180.png","impressum.html"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))); }); // waits until the user clicks "Update now"
 self.addEventListener('message', (e) => { if (e.data === 'skip-waiting') self.skipWaiting(); });
